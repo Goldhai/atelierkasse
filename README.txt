@@ -1,3 +1,1 @@
-AtelierKasse v0.8
-Alle Dateien im bestehenden GitHub-Pages-Repository ersetzen.
-OCR erhält das unveränderte Foto. Nach erfolgreicher OCR: JPEG 88 %, maximal 2400 px, nur wenn kleiner. Bei OCR-Fehler bleibt das Original für erneutes Auslesen erhalten. Nach Komprimierung ist erneute OCR nur mit Archivbild möglich. Zeitlimit 180 Sekunden. Keine geprüfte Steuerbuchhaltung. Vor Update Sicherung exportieren.
+AtelierKasse v0.9. Alle Dateien im bestehenden GitHub Pages Repository ersetzen. Datenbank unverändert. OCR-Worker wird vorab geladen und wiederverwendet; Tesseract-Sprachcache aktiviert. Vorsichtiger Zuschnitt ohne Skalierung, Graustufen/Kontrast, Rückfall auf Original bei unvollständigem Ergebnis. Tesseract wählt den unterstützten WASM-Kern automatisch. App geöffnet lassen. Android-Praxistest ausstehend. Vor Update Sicherung exportieren.
